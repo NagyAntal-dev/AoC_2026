@@ -1,0 +1,76 @@
+# ── Advent of Code ─────────────────────────────────────────────
+# Puzzle inputs are personal; the AoC creator asks that they not be shared publicly.
+input.txt
+input*.txt
+*.input
+inputs/
+input/
+# Session cookie used by input downloaders (aocd, custom scripts, ...)
+.aoc_session
+.aocd/
+session.txt
+cookie.txt
+
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / build output
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# ── Virtual environments / uv ──────────────────────────────────
+.venv/
+venv/
+env/
+# Keep uv.lock and .python-version committed (reproducible environment)
+
+# ── Testing, typing, linting caches ────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.hypothesis/
+
+# Profiling output
+*.prof
+*.lprof
+
+# ── Jupyter ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Secrets / local config ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Editors / IDEs ─────────────────────────────────────────────
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── Claude Code local settings ─────────────────────────────────
+.claude/settings.local.json
