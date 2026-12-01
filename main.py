@@ -1,10 +1,19 @@
 from src.example import greetings
-from src.proba import proba
+from src.day1 import day1
+import argparse
 
-def main():
-    print(greetings("Alice"))
-    print(proba("./inputs/proba.txt").split('\n'))
+def main(day, input_file):
+    match day:
+        case 1:
+            day1(input_file)
+        case _:
+            print(f"Day {day} is not implemented yet.")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=str, default="./test.txt", help="Path to the input file")
+    parser.add_argument("-d","--day", type=int, default=1, help="Day of the challenge")
+    args = parser.parse_args()
+
+    main(args.day, args.input)

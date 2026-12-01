@@ -3,7 +3,6 @@
 input.txt
 input*.txt
 *.input
-inputs/
 input/
 # Session cookie used by input downloaders (aocd, custom scripts, ...)
 .aoc_session
