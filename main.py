@@ -6,6 +6,9 @@ def main(day, input_file):
     match day:
         case 1:
             day1(input_file)
+        case 2:
+            from src.day2 import day2
+            day2(input_file)
         case _:
             print(f"Day {day} is not implemented yet.")
 
