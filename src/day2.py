@@ -1,7 +1,7 @@
 from .utils import load_data
-from enum import Enum
 
-WAYPOINTS = ['r','o','y','g','b','v']
+WAYPOINTS = ["r", "o", "y", "g", "b", "v"]
+
 
 def part1(data):
     current = 0
@@ -15,12 +15,11 @@ def part1(data):
         elif tmp - current == 0:
             step += 6
         else:
-            step += (tmp - current)%6
+            step += (tmp - current) % 6
 
         current = tmp
 
     print(f"Part 1: {step}")
-        
 
 
 def day2(input_file):
