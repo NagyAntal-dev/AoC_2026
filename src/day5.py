@@ -2,23 +2,6 @@ import re
 from .utils import load_data
 from itertools import product
 
-'''
-visited = {0}
-queue = [0]
-
-while queue:
-    current = queue.pop(0)
-
-    for button in buttons:
-        result = button.operation(current)
-
-        if 0 <= result <= 9999 and result not in visited:
-            visited.add(result)
-            queue.append(result)
-
-print(sum(visited))
-'''
-
 
 class Button:
     def __init__(self, label):
@@ -69,13 +52,31 @@ def run_buttons(buttons):
     return int(digits)
 
 def part1(buttons):
-    length = 4
+    length = 3
     res = set()
-    for i in range(1, 4):
+    for i in range(1, 3):
         combos = list(product(buttons, repeat=length))
         for item in combos:
             res.add(run_buttons(item))
     print(f"Part 1: {sum(list(res))}")
+
+def part2(buttons):
+    visited = {0}
+    queue = [0]
+    distinct_ending_numbers = set()
+
+    while queue:
+        current = queue.pop(0)
+
+        for button in buttons:
+            result = button.operation(str(current))
+
+            if 0 <= int(result) <= 9999 and int(result) not in visited:
+                visited.add(int(result))
+                queue.append(int(result))
+                distinct_ending_numbers.add(int(result))
+
+    print(sum(list(distinct_ending_numbers)))
 
 
 
@@ -85,3 +86,4 @@ def day5(file_path):
 
     buttons = [Button(item) for item in data]
     part1(buttons)
+    part2(buttons)
