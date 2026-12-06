@@ -18,6 +18,9 @@ def main(day, input_file):
         case 5:
             from src.day5 import day5
             day5(input_file)
+        case 6:
+            from src.day6 import day6
+            day6(input_file)
         case _:
             print(f"Day {day} is not implemented yet.")
 
