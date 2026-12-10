@@ -9,5 +9,6 @@ from .day6 import day6
 from .day7 import day7
 from .day8 import day8
 from .day9 import day9
+from .day10 import day10
 
-__all__ = ["greetings", "proba", "day1", "day2", "day3", "day4", "day5", "day6", "day7", "day8", "day9"]
+__all__ = ["greetings", "proba", "day1", "day2", "day3", "day4", "day5", "day6", "day7", "day8", "day9", "day10"]
